@@ -1,0 +1,43 @@
+body {
+    background: #34346e;
+background: linear-gradient(90deg, rgba(52, 52, 110, 1) 26%, rgba(48, 48, 156, 1) 58%, rgba(53, 30, 92, 1) 100%);
+    border: 20px;
+}
+
+
+header {
+    text-align: center;
+    font-size: 30px;
+    color: rgb(230, 223, 223);
+    padding: 30px;
+}
+
+
+.Imagen {
+    width: 150px;
+    height: 200px;
+    margin: 16px;
+    transition: 0.5s;
+    
+}
+
+.Imagen:hover{
+    transition: 0.5s;
+    height: 250px;
+    width: 200px;
+    opacity: 70%;
+}
+
+
+.contenedor-peliculas {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    
+    
+}
+
+h2 {
+    color: beige;
+    text-align: center;
+}
